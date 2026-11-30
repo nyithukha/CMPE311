@@ -1,6 +1,6 @@
 # FreeRTOS-Based PWM Fan Controller — CMPE 311
 
-**Author:** Nyi Thu Kha  
+**Author:** Nyi Thu Kha   
 **Course:** CMPE 311, UMBC  
 **Date:** 11/24/2026
 
